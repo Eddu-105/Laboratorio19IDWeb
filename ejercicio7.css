@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.card {
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+#pokemonImg {
+    width: 150px;
+    height: 150px;
+    image-rendering: pixelated;
+}
+
+#mensaje {
+    color: red;
+    margin-top: 10px;
+}
